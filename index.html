@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tienda Virtual</title>
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="header">
+   <div class="flex">
+      <a href="index.html" class="logo">Tienda-Feliz</a>
+      <a href="index.html" class="cart">Ver productos</a>
+      <a href="cart.html" class="cart">Carro <span id="cart-count">0</span></a>
+      <div id="menu-btn" class="fa-solid fa-basket-shopping"></div>
+   </div>
+</header>
+
+<section class="products">
+    <h1 class="heading">ÚLTIMOS PRODUCTOS, BUEN PRECIO</h1>
+    <div class="box-container">
+
+        <!-- Cada producto debe incluir data-atributos -->
+        <div class="box">
+            <img src="images/food-1.png" alt="">
+            <h3>Hamburguesa</h3>
+            <div class="price">10.5</div>
+            <button class="btn add-to-cart"
+                data-name="Hamburguesa"
+                data-price="10.5"
+                data-img="images/food-1.png">
+                Añadir al carro
+            </button>
+        </div>
+
+        <div class="box">
+            <img src="images/food-2.png" alt="">
+            <h3>Pizza</h3>
+            <div class="price">17.9</div>
+            <button class="btn add-to-cart"
+                data-name="Pizza"
+                data-price="17.9"
+                data-img="images/food-2.png">
+                Añadir al carro
+            </button>
+        </div>
+
+        <div class="box">
+            <img src="images/food-3.png" alt="">
+            <h3>Sandwich</h3>
+            <div class="price">5.90</div>
+            <button class="btn add-to-cart"
+                data-name="Sandwich"
+                data-price="5.90"
+                data-img="images/food-3.png">
+                Añadir al carro
+            </button>
+        </div>
+
+        <div class="box">
+            <img src="images/food-4.png" alt="">
+            <h3>Emparedado</h3>
+            <div class="price">5.50</div>
+            <button class="btn add-to-cart"
+                data-name="Emparedado"
+                data-price="5.50"
+                data-img="images/food-4.png">
+                Añadir al carro
+            </button>
+        </div>
+
+        <div class="box">
+            <img src="images/food-5.png" alt="">
+            <h3>Soda CooCoo</h3>
+            <div class="price">7.00</div>
+            <button class="btn add-to-cart"
+                data-name="Soda CooCoo"
+                data-price="7.00"
+                data-img="images/food-5.png">
+                Añadir al carro
+            </button>
+        </div>
+
+        <div class="box">
+            <img src="images/food-6.png" alt="">
+            <h3>Papas Fritas</h3>
+            <div class="price">6.90</div>
+            <button class="btn add-to-cart"
+                data-name="Papas Fritas"
+                data-price="6.90"
+                data-img="images/food-6.png">
+                Añadir al carro
+            </button>
+        </div>
+
+    </div>
+</section>
+
+<script src="js/cart.js"></script>
+
+</body>
+</html>

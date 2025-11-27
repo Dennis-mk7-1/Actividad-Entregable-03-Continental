@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+   <meta charset="UTF-8">
+   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+   <title>Carrito de Compras</title>
+
+   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+   <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="header">
+   <div class="flex">
+      <a href="index.html" class="logo">Tienda-Feliz</a>
+      <a href="index.html" class="cart">Ver productos</a>
+      <a href="cart.html" class="cart">Carro <span id="cart-count">0</span></a>
+   </div>
+</header>
+
+<section class="shopping-cart">
+
+   <h1 class="heading">CARRITO DE COMPRAS</h1>
+
+   <table>
+      <thead>
+         <th>Imagen</th>
+         <th>Nombre</th>
+         <th>Precio</th>
+         <th>Cantidad</th>
+         <th>Total</th>
+         <th>Acción</th>
+      </thead>
+      <tbody id="cart-table-body">
+      </tbody>
+   </table>
+
+   <div class="checkout-btn">
+      <a id="checkout-btn" class="btn">Procesar pago</a>
+   </div>
+
+</section>
+
+<!-- CHECKOUT -->
+<div class="order-message-container" id="checkout-box" style="display:none;">
+   <div class="message-container">
+      <h3>Gracias por su compra!</h3>
+      <div class="order-detail" id="checkout-details"></div>
+   </div>
+</div>
+<div class="clear-btn">
+      <a id="clear-btn" class="btn">Limpiar</a>
+   </div>
+
+<script src="js/cart.js"></script>
+
+</body>
+</html>
